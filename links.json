@@ -1,0 +1,118 @@
+{
+  "updated_at": "2026-12-28T17:55:00Z",
+  "handle": "@pre.focus",
+  "items": [
+    {
+      "keyword": "LORASEC",
+      "week": "2026-W53",
+      "layer": "L3/L4",
+      "title": "40+ Weaponized Hugging Face Repos Probed AI Cloud Metadata",
+      "resource_label": "Read Full Report & Egress Lockdown",
+      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+    },
+    {
+      "keyword": "ECHOFIX",
+      "week": "2026-W53",
+      "layer": "L2-Tools",
+      "title": "De-Cloud Your Old Amazon Echo Into a 100% Local Home Assistant Voice Satellite",
+      "resource_label": "Open GitHub Repo (echo-dot-assist)",
+      "url": "https://github.com/Gamer92000/echo-dot-assist"
+    },
+    {
+      "keyword": "DROPCERT",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "iOS BoringSSL Flaw (CVE-2026-114015): Zero-Tap AirDrop PDFs",
+      "resource_label": "Read Advisory & iOS 27.3.1 Fix",
+      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
+    },
+    {
+      "keyword": "GARAK",
+      "week": "2026-W53",
+      "layer": "L2-Tools",
+      "title": "nmap for LLMs: NVIDIA's Open-Source Scanner Tests 190+ Injection & Jailbreak Probes",
+      "resource_label": "Open GitHub Repo (NVIDIA/garak)",
+      "url": "https://github.com/NVIDIA/garak"
+    },
+    {
+      "keyword": "ADMFIX",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Adminer 9.8 Pre-Auth RCE & docker:latest Exposure",
+      "resource_label": "Read Advisory & Adminer 6.3.4 Fix",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
+    },
+    {
+      "keyword": "MONTY",
+      "week": "2026-W53",
+      "layer": "L2-Tools",
+      "title": "Pydantic's Rust Python Sandbox Boots in <1ms",
+      "resource_label": "Open GitHub Repo (pydantic/monty)",
+      "url": "https://github.com/pydantic/monty"
+    },
+    {
+      "keyword": "CRONCHK",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Debian/Ubuntu anacron Backdoor: 4 KB Root Stager Hidden in an Error Message",
+      "resource_label": "Read Full Report & Distro Scope",
+      "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+      "keyword": "MCPSEC",
+      "week": "2026-W52",
+      "layer": "L3/L4",
+      "title": "IETF's New MCP Security Draft + Why 127.0.0.1 Doesn't Protect Local AI Tools",
+      "resource_label": "Read IETF MCP Security Draft",
+      "url": "https://datatracker.ietf.org/doc/html/draft-mohiuddin-mcp-security-considerations-01"
+    },
+    {
+      "keyword": "MEETOS",
+      "week": "2026-W52",
+      "layer": "L2-Tools",
+      "title": "Local-First AI Meeting Notepad in Rust (No Call Bots, Local SQLite)",
+      "resource_label": "Open GitHub Repo (fastrepl/anarlog)",
+      "url": "https://github.com/fastrepl/anarlog"
+    },
+    {
+      "keyword": "STAGING",
+      "week": "2026-W52",
+      "layer": "L1-Breaking",
+      "title": "Cloudflare's 3,000% Surge in AI Hacking IR Calls — Staging Hit First",
+      "resource_label": "Read Cloudflare REACT Report",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "keyword": "HARAPI",
+      "week": "2026-W52",
+      "layer": "L2-Tools",
+      "title": "Turn Any Website Into a Typed API Client in 60s (Auto-HAR to SDK)",
+      "resource_label": "Open GitHub Repo (reverse-api-engineer)",
+      "url": "https://github.com/kalil0321/reverse-api-engineer"
+    },
+    {
+      "keyword": "KEYPORT",
+      "week": "2026-W52",
+      "layer": "L1-Breaking",
+      "title": "2,500+ Mechanical Keyboards Expose an Unauthenticated Localhost gRPC Server (:3814)",
+      "resource_label": "Read Risky Bulletin Investigation",
+      "url": "https://risky.biz/risky-bulletin-your-fancy-keyboard-may-get-you-pwned/"
+    },
+    {
+      "keyword": "DECOY",
+      "week": "2026-W52",
+      "layer": "L2-Tools",
+      "title": "Stop Returning 403s to AI Hackers: Open-Source Deception Proxy (22 -> 0 Exploits)",
+      "resource_label": "Open GitHub Repo (manifold-security/chicane)",
+      "url": "https://github.com/manifold-security/chicane"
+    },
+    {
+      "keyword": "KTLS",
+      "week": "2026-W52",
+      "layer": "L1-Breaking",
+      "title": "Dirty Wrap (CVE-2026-145930): 8-Year Linux Kernel Bug Escapes Docker to Root in 1s",
+      "resource_label": "Read Dirty Wrap Technical Writeup",
+      "url": "https://agus.red/DirtyWrap"
+    }
+  ]
+}
