@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@pre.focus — Video Keyword Links</title>
+  <meta name="description" content="Search any keyword from a @pre.focus video to grab the GitHub repo, security advisory, or checklist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B192C;
+      --surface: #11243D;
+      --surface-hover: #162E4E;
+      --border: rgba(244, 246, 248, 0.12);
+      --accent: #00FF87;
+      --blue: #1E6091;
+      --text: #F4F6F8;
+      --muted: #9FB3C8;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: radial-gradient(circle at top center, #132C4A 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      min-height: 100vh;
+      padding: 28px 16px 56px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: rgba(0, 255, 135, 0.1);
+      border: 1px solid rgba(0, 255, 135, 0.3);
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      font-size: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .search-box {
+      position: sticky;
+      top: 12px;
+      z-index: 10;
+      margin: 20px 0 14px;
+    }
+
+    .search-input {
+      width: 100%;
+      background: rgba(11, 25, 44, 0.92);
+      backdrop-filter: blur(10px);
+      border: 2px solid rgba(0, 255, 135, 0.45);
+      border-radius: 14px;
+      color: var(--text);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 16px;
+      font-weight: 700;
+      padding: 15px 46px 15px 18px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      text-transform: uppercase;
+    }
+
+    .search-input::placeholder {
+      color: #7D95AE;
+      text-transform: none;
+      font-weight: 500;
+      font-size: 14px;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 4px rgba(0, 255, 135, 0.16);
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(244, 246, 248, 0.12);
+      border: none;
+      color: var(--text);
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      font-size: 15px;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clear-btn.visible { display: flex; }
+
+    .pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .pill {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .pill:hover, .pill.active {
+      color: var(--bg);
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .status {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .card:hover {
+      background: var(--surface-hover);
+      border-color: rgba(0, 255, 135, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .card.exact {
+      border: 2px solid var(--accent);
+      box-shadow: 0 0 24px rgba(0, 255, 135, 0.14);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .kw-badge {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--bg);
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .card-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 12px;
+    }
+
+    .cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .empty {
+      text-align: center;
+      padding: 36px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 16px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="brand">@PRE.FOCUS // KEYWORD HUB</div>
+      <h1>Find Your Video Link</h1>
+      <p class="subtitle">Type the keyword from the clip to open the exact GitHub repo, advisory, or guide.</p>
+    </header>
+
+    <div class="search-box">
+      <input
+        id="search"
+        class="search-input"
+        type="search"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        placeholder="Type keyword (e.g. MONTY, GARAK, KTLS)..."
+      />
+      <button id="clearBtn" class="clear-btn" aria-label="Clear search">&times;</button>
+    </div>
+
+    <div id="pills" class="pills"></div>
+    <div id="status" class="status"></div>
+    <section id="list" class="list"></section>
+
+    <footer>
+      Visual cybersecurity, AI &amp; engineering explainers &middot; @pre.focus
+    </footer>
+  </main>
+
+  <script>
+    const searchEl = document.getElementById('search');
+    const clearBtn = document.getElementById('clearBtn');
+    const pillsEl = document.getElementById('pills');
+    const statusEl = document.getElementById('status');
+    const listEl = document.getElementById('list');
+
+    let allItems = [];
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/[&<>"']/g, (m) => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+      }[m]));
+    }
+
+    function render(query) {
+      const q = (query || '').trim().toUpperCase();
+      clearBtn.classList.toggle('visible', q.length > 0);
+
+      document.querySelectorAll('.pill').forEach((p) => {
+        p.classList.toggle('active', p.dataset.kw === q);
+      });
+
+      const matches = !q
+        ? allItems
+        : allItems
+            .filter((item) => {
+              const kw = (item.keyword || '').toUpperCase();
+              const title = (item.title || '').toUpperCase();
+              const layer = (item.layer || '').toUpperCase();
+              return kw.includes(q) || title.includes(q) || layer.includes(q);
+            })
+            .sort((a, b) => {
+              const aExact = (a.keyword || '').toUpperCase() === q ? 1 : 0;
+              const bExact = (b.keyword || '').toUpperCase() === q ? 1 : 0;
+              return bExact - aExact;
+            });
+
+      statusEl.textContent = q
+        ? `${matches.length} match${matches.length === 1 ? '' : 'es'} for "${q}"`
+        : `${allItems.length} latest video resources`;
+
+      if (!matches.length) {
+        listEl.innerHTML = `<div class="empty">No link found for <strong>${escapeHtml(q)}</strong> yet.<br/>Try another keyword or clear the search box to browse all clips.</div>`;
+        return;
+      }
+
+      listEl.innerHTML = matches.map((item) => {
+        const kw = escapeHtml((item.keyword || '').toUpperCase());
+        const isExact = q && (item.keyword || '').toUpperCase() === q;
+        return `
+          <a class="card ${isExact ? 'exact' : ''}" href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer">
+            <div class="card-top">
+              <span class="kw-badge">${kw}</span>
+              <span class="meta">${escapeHtml(item.layer || '')}${item.week ? ' · ' + escapeHtml(item.week) : ''}</span>
+            </div>
+            <div class="card-title">${escapeHtml(item.title)}</div>
+            <div class="cta-row">
+              <span>${escapeHtml(item.resource_label || 'Open Resource')}</span>
+              <span>&rarr;</span>
+            </div>
+          </a>
+        `;
+      }).join('');
+    }
+
+    async function init() {
+      try {
+        const res = await fetch('./links.json', { cache: 'no-store' });
+        const data = await res.json();
+        allItems = Array.isArray(data.items) ? data.items : [];
+
+        pillsEl.innerHTML = allItems.slice(0, 8).map((item) => {
+          const kw = escapeHtml((item.keyword || '').toUpperCase());
+          return `<button class="pill" type="button" data-kw="${kw}">${kw}</button>`;
+        }).join('');
+
+        pillsEl.addEventListener('click', (e) => {
+          const btn = e.target.closest('.pill');
+          if (!btn) return;
+          const next = searchEl.value.trim().toUpperCase() === btn.dataset.kw ? '' : btn.dataset.kw;
+          searchEl.value = next;
+          render(next);
+        });
+
+        const params = new URLSearchParams(window.location.search);
+        const initialKw = params.get('k') || params.get('q') || '';
+        if (initialKw) searchEl.value = initialKw.toUpperCase();
+        render(initialKw);
+      } catch (err) {
+        listEl.innerHTML = '<div class="empty">Unable to load links right now. Please refresh in a moment.</div>';
+      }
+    }
+
+    searchEl.addEventListener('input', (e) => render(e.target.value));
+    clearBtn.addEventListener('click', () => {
+      searchEl.value = '';
+      render('');
+      searchEl.focus();
+    });
+
+    init();
+  </script>
+</body>
+</html>
