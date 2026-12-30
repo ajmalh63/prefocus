@@ -1,7 +1,47 @@
 {
-  "updated_at": "2026-12-28T17:55:00Z",
+  "updated_at": "2026-12-30T15:27:00Z",
   "handle": "@pre.focus",
   "items": [
+    {
+      "keyword": "LOGO",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "iPhone Stealer (P7) Hides C2 Addresses Inside Nike, Facebook & Telegram Logos",
+      "resource_label": "Read iVerify Report & IOC Checklist",
+      "url": "https://www.iverify.com/blog/iphone-stealer-hides-server-list-nike-facebook-telegram-logos"
+    },
+    {
+      "keyword": "MARLIN",
+      "week": "2026-W53",
+      "layer": "L7-AI",
+      "title": "Marlin-4B: 2.6 GB Local LLM Beats 24B Rival at 114.9 tok/s (Audited)",
+      "resource_label": "Open GitHub Repo (simeronAI/marlin)",
+      "url": "https://github.com/simeronAI/marlin"
+    },
+    {
+      "keyword": "BUNKER",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "BunkerBuster (CVE-2026-157642): 12-Year Linux Kernel IPv6 Firewall Bypass",
+      "resource_label": "Read Ikotas Labs Advisory & Patch Info",
+      "url": "https://ikotaslabs.com/en/news/2026-12-28"
+    },
+    {
+      "keyword": "WEIGHTS",
+      "week": "2026-W53",
+      "layer": "L7-AI",
+      "title": "When AI Agents Rewrite Model Weights Without Gradients (arXiv:2612.44245)",
+      "resource_label": "Read arXiv Paper & Eval Breakdown",
+      "url": "https://huggingface.co/papers/2612.44245"
+    },
+    {
+      "keyword": "TROOMI",
+      "week": "2026-W53",
+      "layer": "L5-Teardown",
+      "title": "Troomi Kids' Phone API Teardown: Military-Grade Claims vs Exposed Call Logs",
+      "resource_label": "Read Pentester.ca Security Teardown",
+      "url": "https://pentester.ca/blog/troomi"
+    },
     {
       "keyword": "LORASEC",
       "week": "2026-W53",
@@ -78,7 +118,7 @@
       "keyword": "STAGING",
       "week": "2026-W52",
       "layer": "L1-Breaking",
-      "title": "Cloudflare's 3,000% Surge in AI Hacking IR Calls — Staging Hit First",
+      "title": "Cloudflare's 3,000% Surge in AI Hacking IR Calls \u2014 Staging Hit First",
       "resource_label": "Read Cloudflare REACT Report",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
