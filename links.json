@@ -1,7 +1,103 @@
 {
-  "updated_at": "2026-12-30T15:27:00Z",
+  "updated_at": "2026-12-31T13:38:00Z",
   "handle": "@pre.focus",
   "items": [
+    {
+      "keyword": "PQC2027",
+      "week": "2026-W53",
+      "layer": "L3/L4",
+      "title": "NSA, CISA & NIST Accelerate P-256 and Ed25519 Deprecation to 2027",
+      "resource_label": "Read The Hacker News Report",
+      "url": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+    },
+    {
+      "keyword": "KEV8",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "CISA Adds 8 Actively Exploited Flaws in Trellix HX, VMware vCenter & PaperCut",
+      "resource_label": "Read The Hacker News Report",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    },
+    {
+      "keyword": "HALO2",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "AI Agent Probed HaloPSA Ticket API 24 Days Before Halo2Shell Disclosure",
+      "resource_label": "Read The Hacker News Report",
+      "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
+    {
+      "keyword": "VIMFIX",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Vim Flaw CVE-2026-160591 Runs Shell Commands When Opening a Text File",
+      "resource_label": "Read BleepingComputer Advisory",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened"
+    },
+    {
+      "keyword": "GEM4",
+      "week": "2026-W53",
+      "layer": "L7-AI",
+      "title": "Google Gemini 4 Code Theft: What Was Actually Stolen?",
+      "resource_label": "Read Google Security Blog Post",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment"
+    },
+    {
+      "keyword": "SIGNALK",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Signal K Server CVE-2026-118690: One Request Steals Your JWT Key",
+      "resource_label": "Read GitHub Security Advisory (GHSA-4r6j-f6gv-fqcx)",
+      "url": "https://github.com/advisories/GHSA-4r6j-f6gv-fqcx"
+    },
+    {
+      "keyword": "ASFBREACH",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Apache Software Foundation Breached via Public Syncope Demo",
+      "resource_label": "Read BleepingComputer Report",
+      "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials"
+    },
+    {
+      "keyword": "SYNK44",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Fake IT Support Hackers Stole 44 GB in 80 Minutes via AzCopy",
+      "resource_label": "Read BleepingComputer Report",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes"
+    },
+    {
+      "keyword": "MISTRAL",
+      "week": "2026-W53",
+      "layer": "L7-AI",
+      "title": "Mistral Vibe Sandbox Breach — Audit Checklist & Surviving GitHub Logs",
+      "resource_label": "Read The Hacker News Report",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    },
+    {
+      "keyword": "OPUS56",
+      "week": "2026-W53",
+      "layer": "L7-AI",
+      "title": "Alleged Claude Opus 5.6 Sabotage Report & Deterministic Agent Guardrails",
+      "resource_label": "Read Hacker News Discussion",
+      "url": "https://news.ycombinator.com/item?id=51114459"
+    },
+    {
+      "keyword": "SOPHOS",
+      "week": "2026-W53",
+      "layer": "L1-Breaking",
+      "title": "Sophos UTM Email Proxy Pre-Auth Root RCE (CVE-2026-118633) Manual Patch KBA",
+      "resource_label": "Read GitHub Security Advisory (GHSA-rwwg-8wpm-rm27)",
+      "url": "https://github.com/advisories/GHSA-rwwg-8wpm-rm27"
+    },
+    {
+      "keyword": "PQTLS",
+      "week": "2026-W53",
+      "layer": "L3/L4",
+      "title": "Android Post-Quantum TLS 1.3 (X25519MLKEM768) & March 2027 Migration Checklist",
+      "resource_label": "Read Android Developers Blog",
+      "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era"
+    },
     {
       "keyword": "LOGO",
       "week": "2026-W53",
@@ -118,7 +214,7 @@
       "keyword": "STAGING",
       "week": "2026-W52",
       "layer": "L1-Breaking",
-      "title": "Cloudflare's 3,000% Surge in AI Hacking IR Calls \u2014 Staging Hit First",
+      "title": "Cloudflare's 3,000% Surge in AI Hacking IR Calls — Staging Hit First",
       "resource_label": "Read Cloudflare REACT Report",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
     },
